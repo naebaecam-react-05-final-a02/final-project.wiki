@@ -776,11 +776,24 @@ if (response) {
 
 ### 📷 View
 <details>
-<summary>대시보드</summary>
-<img src="https://github.com/user-attachments/assets/ada8fa82-0756-4657-9272-97164a5abe9f" />
+<summary>챌린지 목록 조회</summary>
+<img src="https://github.com/user-attachments/assets/52c1aaba-59e1-46a0-963f-5602e9250ae2" />
+<img src="https://github.com/user-attachments/assets/fa13ab1a-7d1f-4a3e-9bb3-02e783947a0b" />
 </details>
 
 <details>
-<summary>그래프 반응형</summary>
-<img src="https://github.com/user-attachments/assets/87f0cc8f-0ccf-49db-8234-a2186a8a30a4" />
+<summary>챌린지 생성</summary>
+<img src="https://github.com/user-attachments/assets/78af3021-f1ed-4374-a8c9-92fcbbb416bd" />
+</details>
+
+<details>
+<summary>챌린지 수정</summary>
+<img src="https://github.com/user-attachments/assets/631c4092-1eeb-4de5-8355-bb88a02127a5" />
+<img src="https://github.com/user-attachments/assets/d0190f66-6533-491a-aaad-e81ad275e3aa" />
+</details>
+
+<details>
+<summary>챌린지 인증</summary>
+<img src="https://github.com/user-attachments/assets/3c7cc01c-77e3-4aff-8319-abfe3ee789cb" />
+<img src="https://github.com/user-attachments/assets/eec18929-64ac-46eb-978b-929496277396" />
 </details>
