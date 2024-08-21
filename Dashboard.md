@@ -186,6 +186,24 @@ const { experience: requiredExperience } = levelData.expInfo;
 </ResponsiveContainer>
 ```
 
+```typescript
+// 특정 행동 시 경험치를 획득할 수 있습니다.
+// 아래 예로 챌린지 인증 시 경험치를 10 얻을 수 있습니다.
+verify(verifyData, {
+    onSuccess: () => {
+        modal.alert(['등록되었습니다.']);
+        // 인증 등록 성공 시 경험치를 10 올려줍니다.
+        levelUp({ exp: 10 });
+        queryClient.invalidateQueries({ queryKey: ['verifications', { cid: cid }] });
+        router.replace(`/challenges/${cid}/verification/list`);
+    },
+    onError: (error) => {
+        modal.alert(['등록에 실패하였습니다.']);
+        console.error('Chaalenge Verify Failed', error);
+    },
+});
+```
+
 </details>
 
 
