@@ -88,7 +88,8 @@ const LoginForm = () => {
 </details>
 <details>
 <summary>비밀번호 재설정 프로세스</summary>
-`
+
+```typescript
 const ResetPasswordProcess = () => {
   const [step, setStep] = useState<'request' | 'reset'>('request');
   const [email, setEmail] = useState('');
@@ -105,10 +106,11 @@ const ResetPasswordProcess = () => {
     </div>
   );
 };
-`
+```
 </details>
 
 ### 📷 View
+
 <details>
 <summary>로그인 페이지</summary>
 <img src="https://github.com/user-attachments/assets/76977f74-3d01-468a-a960-de02f781c870" />
@@ -116,10 +118,14 @@ const ResetPasswordProcess = () => {
 
 <details>
 <summary>회원가입 페이지</summary>
-<img src="https://github.com/user-attachments/assets/25b5b0af-6689-45e1-b5d2-33c041ec7ec8" />
+<img src="https://github.com/user-attachments/assets/df84bcc0-f9a5-4ffd-a72f-7db06778b517" />
+<img src="https://github.com/user-attachments/assets/f421ca4a-f12b-40b7-b5ff-b4884442ecf1" />
 </details>
+
+
 
 <details>
 <summary>비밀번호 재설정 페이지</summary>
-<img src="https://github.com/user-attachments/assets/3a865217-55c9-4493-a0df-ca7560d85cd0" />
+<img src="https://github.com/user-attachments/assets/fa744e16-561e-4129-8295-4b7043eee6dc" />
+<img src="https://github.com/user-attachments/assets/9a6d7cab-7206-42ec-beab-27951a3a1062" />
 </details>
