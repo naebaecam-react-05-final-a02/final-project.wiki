@@ -15,13 +15,22 @@
 ### 💻 Code
 
 <details>
-<summary>대시보드</summary>
+<summary>식단 등록 및 수정</summary>
 
 ```typescript
+
 ```
 
 </details>
 
+<details>
+<summary>음식 영양성분 검색</summary>
+
+```typescript
+
+```
+
+</details>
 
 ### 📷 View
 <details>
