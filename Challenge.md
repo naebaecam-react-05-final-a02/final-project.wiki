@@ -777,8 +777,12 @@ if (response) {
 ### 📷 View
 <details>
 <summary>챌린지 목록 조회</summary>
+
+<div style={{display: flex}}>
 <img src="https://github.com/user-attachments/assets/52c1aaba-59e1-46a0-963f-5602e9250ae2" />
 <img src="https://github.com/user-attachments/assets/fa13ab1a-7d1f-4a3e-9bb3-02e783947a0b" />
+</div>
+
 </details>
 
 <details>
@@ -788,12 +792,20 @@ if (response) {
 
 <details>
 <summary>챌린지 수정</summary>
+
+<div style={{display: flex}}>
 <img src="https://github.com/user-attachments/assets/631c4092-1eeb-4de5-8355-bb88a02127a5" />
 <img src="https://github.com/user-attachments/assets/d0190f66-6533-491a-aaad-e81ad275e3aa" />
+</div>
+
 </details>
 
 <details>
 <summary>챌린지 인증</summary>
+
+<div style={{display: flex}}>
 <img src="https://github.com/user-attachments/assets/3c7cc01c-77e3-4aff-8319-abfe3ee789cb" />
 <img src="https://github.com/user-attachments/assets/eec18929-64ac-46eb-978b-929496277396" />
+</div>
+
 </details>
